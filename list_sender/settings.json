@@ -1,6 +1,8 @@
 {
   "token": "TOKEN_DO_BOT_REMOVIDO",
-  "canal": [],
+  "canal": [
+    -123456789
+  ],
   "id": [
     123456789,
     123456789
