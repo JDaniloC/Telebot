@@ -1,9 +1,7 @@
 {
   "token": "TOKEN_DO_BOT_REMOVIDO",
-  "metatrader": "C:\\Users\\danil\\AppData\\Roaming\\MetaQuotes\\Terminal\\9D15457EC01AD10E06A932AAC616DC32\\MQL4",
-  "canais": [
-    -1001234567890
-  ],
+  "metatrader": "C:/Users/danil/AppData/Roaming/MetaQuotes/Terminal/9D15457EC01AD10E06A932AAC616DC32/MQL4",
+  "canais": [],
   "id": [
     123456789,
     123456789
